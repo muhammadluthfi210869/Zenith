@@ -31,7 +31,7 @@ Proyek Zenith Studio menggunakan **OpenRouter API** (dengan model Google Gemini 
 
 2. Edit `.env.local` dan isi dengan API key Anda:
    ```env
-   OPENROUTER_API_KEY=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
+   OPENROUTER_API_KEY=sk-or-v1-xxxxxxxxxxxxxxxx
    SITE_URL=https://zenith-studio.vercel.app
    SITE_NAME=Zenith Studio
    ```
